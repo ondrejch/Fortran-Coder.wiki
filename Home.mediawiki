@@ -1,7 +1,17 @@
 Welcome to the Fortran-Coder wiki!
 
-==Weekly updates TBD meetings==
+=Weekly updates TBD meetings=
 * [[2023-10-31 to 2023-11-07]]
+
+=Overall plan=
+# Theoretical fundaments - go over background information
+# Hands-on practice - make a model tell you a story about cast/dogs/trains/..., play with temperature, repeat penalty, and model seed. 
+# Fine-tuning of a foundational model, Code LLama in our case
+## Full fine-tuning
+## [https://arxiv.org/abs/2106.09685 LoRA]
+# Training data set - curated FORTRAN code
+# Evaluation and benchmarks
+# Publish a paper!
 
 =Resources=
 
@@ -15,4 +25,4 @@ Welcome to the Fortran-Coder wiki!
 * [https://github.com/ggerganov/llama.cpp llama.cpp]
 * [https://github.com/abetlen/llama-cpp-python Python Bindings for llama.cpp]
 * [https://huggingface.co/TheBloke Quantized models]
-* [https://github.com/ondrejch/MSR-necromancer MSR Necromancer project], [https://github.com/ondrejch/MSR-necromancer/blob/main/src/proofread_llm.py Skeleton infenrence code using llama-cpp-python]
+* [https://github.com/ondrejch/MSR-necromancer MSR Necromancer project], [https://github.com/ondrejch/MSR-necromancer/blob/main/src/proofread_llm.py Skeleton inference code using llama-cpp-python]
