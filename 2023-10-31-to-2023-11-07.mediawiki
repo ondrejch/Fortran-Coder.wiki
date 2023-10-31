@@ -1,14 +1,14 @@
 Progress from 2023-10-31 to 2023-11-07
 
 =Ondrej Chvala=
-* Wrote wiki draft!
+* Wrote wiki draft
 * My story:
 <code>
 $ ./main -t 18 -ngl 64  -m ./models/Wizard-Vicuna-13B-Uncensored.gguf.q5_K_S.bin -c 2048 --temp 0.8  --repeat_penalty 1.1 --color -i -ins --seed 23
 </code>
-<quote>
-> tell me a story about cats
- Once upon a time, there was a little kitten named Whiskers. She was just a wee thing, but she had the biggest personality you've ever seen! Whiskers loved to play and explore, and she spent her days running around her owner's house like a wild thing. One day, while playing hide-and-seek with her sister, Whiskers accidentally fell through an open window. She found herself lost in the big city and didn't know how to get home. As nightfall approached, she began to feel scared and lonely. Just when she thought all was lost, a kind-hearted stranger saw her wandering around and took her to a local animal shelter. Whiskers was reunited with her owner the next day, but not before making some new feline friends at the shelter. The moral of the story is that even when things seem scary or uncertain, there are always people out there willing to help and lend a paw.
+
+  > tell me a story about cats
+  Once upon a time, there was a little kitten named Whiskers. She was just a wee thing, but she had the biggest personality you've ever seen! Whiskers loved to play and explore, and she spent her days running around her owner's house like a wild thing. One day, while playing hide-and-seek with her sister, Whiskers accidentally fell through an open window. She found herself lost in the big city and didn't know how to get home. As nightfall approached, she began to feel scared and lonely. Just when she thought all was lost, a kind-hearted stranger saw her wandering around and took her to a local animal shelter. Whiskers was reunited with her owner the next day, but not before making some new feline friends at the shelter. The moral of the story is that even when things seem scary or uncertain, there are always people out there willing to help and lend a paw.
 </quote>
 
 =Add Your Name!=
