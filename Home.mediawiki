@@ -2,6 +2,7 @@ Welcome to the Fortran-Coder wiki!
 
 =Weekly updates TBD meetings=
 * [[2023-10-31 to 2023-11-07]]
+* [[2023-11-07 to 2023-11-28]]
 
 =Overall plan=
 # Theoretical fundaments - go over background information
